@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our comprehensive product portfolio - Trovent Life Sciences">
+    <title>Products - Trovent Life Sciences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">TROVENT</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link active">Products</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Products Page with Mesh Gradient Background -->
+    <section class="products-page">
+        <div class="page-background">
+            <div class="gradient-mesh"></div>
+        </div>
+        <div class="container">
+            <h1 class="page-title scroll-fade-in">Our Product Portfolio</h1>
+            <p class="page-subtitle scroll-fade-in">Discover our comprehensive range of pharmaceutical solutions</p>
+
+            <!-- Filter Buttons - Glass Pills -->
+            <div class="filter-container scroll-fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="gastro">Gastro</button>
+                <button class="filter-btn" data-filter="pain-mgmt">Pain Mgmt</button>
+                <button class="filter-btn" data-filter="antibiotics">Antibiotics</button>
+                <button class="filter-btn" data-filter="neuro-vit">Neuro/Vit</button>
+                <button class="filter-btn" data-filter="specialty">Specialty</button>
+            </div>
+
+            <!-- Product Grid - Bento Grid Style -->
+            <div class="product-grid">
+                <!-- Gastroenterology Products -->
+                <article class="product-card scroll-fade-in" data-category="gastro">
+                    <h3 class="product-name">TRORAB-DSR</h3>
+                    <p class="product-salt">Rabeprazole 20mg + Domperidone 30mg</p>
+                    <p class="product-usp">Instant Freedom from Nausea & Acidity</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="gastro">
+                    <h3 class="product-name">ESTRO-L</h3>
+                    <p class="product-salt">Pantoprazole 40mg + Levosulpiride 75mg</p>
+                    <p class="product-usp">For Stubborn, Erosive GERD</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="gastro">
+                    <h3 class="product-name">ESTRO-D40</h3>
+                    <p class="product-salt">Esomeprazole 40mg + Domperidone 30mg</p>
+                    <p class="product-usp">Powerful PPI with Prokinetic action</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="gastro">
+                    <h3 class="product-name">PANTO IV</h3>
+                    <p class="product-salt">Pantoprazole 40mg Inj</p>
+                    <p class="product-usp">Acute Acid Control for Hospital Use</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="gastro">
+                    <h3 class="product-name">TROCETRON</h3>
+                    <p class="product-salt">Ondansetron 4mg Inj</p>
+                    <p class="product-usp">Controls Post-Op Nausea & Vomiting</p>
+                </article>
+
+                <!-- Pain Management (Orthopedics) Products -->
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">VENTOXIB-TH</h3>
+                    <p class="product-salt">Etoricoxib 60mg + Thiocolchicoside 4mg</p>
+                    <p class="product-usp">Mobility Restored in 15 Minutes</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">VENTOXIB-90</h3>
+                    <p class="product-salt">Etoricoxib 90mg</p>
+                    <p class="product-usp">Specific COX-2 Inhibitor for Severe Pain</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">VENTOXIB-GEL</h3>
+                    <p class="product-salt">Diclofenac + Methyl Salicylate</p>
+                    <p class="product-usp">Instant Topical Pain Relief</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">TROLAC-DT</h3>
+                    <p class="product-salt">Ketorolac Tromethamine 10mg</p>
+                    <p class="product-usp">The Dental Pain Specialist (Dispersible)</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">TROFENAC-SP</h3>
+                    <p class="product-salt">Aceclofenac + Para + Serratiopeptidase</p>
+                    <p class="product-usp">The Power Trio for Swelling</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">DICLOVENT-SP</h3>
+                    <p class="product-salt">Diclofenac + Para + Serratiopeptidase</p>
+                    <p class="product-usp">Fast Relief from Inflammation</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="pain-mgmt">
+                    <h3 class="product-name">TROFLAM</h3>
+                    <p class="product-salt">Trypsin + Bromelain + Rutoside</p>
+                    <p class="product-usp">Accelerates Wound Healing & Edema reduction</p>
+                </article>
+
+                <!-- Antibiotics Products -->
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">VENCLAVE-625</h3>
+                    <p class="product-salt">Amoxycillin + Clavulanic Acid</p>
+                    <p class="product-usp">Demolish Resistance, Protect the Gut</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">VENPOD</h3>
+                    <p class="product-salt">Cefpodoxime Proxetil 200mg</p>
+                    <p class="product-usp">Switch Therapy Specialist (3rd Gen Cephalosporin)</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">C-TROZ 1.5</h3>
+                    <p class="product-salt">Cefoperazone + Sulbactam Inj</p>
+                    <p class="product-usp">Critical Care Specialist for Severe Infections</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">TROKACIN-500</h3>
+                    <p class="product-salt">Amikacin 500mg Inj</p>
+                    <p class="product-usp">Widest Spectrum Aminoglycoside</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">TROCEF-500</h3>
+                    <p class="product-salt">Cefuroxime Axetil 500mg</p>
+                    <p class="product-usp">The Lung Specialist for Pneumonia</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">DOXYWENT-L</h3>
+                    <p class="product-salt">Doxycycline + Lactic Bacillus</p>
+                    <p class="product-usp">For Acne & RTI (Protects Gut Flora)</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="antibiotics">
+                    <h3 class="product-name">RIFEM-200/400</h3>
+                    <p class="product-salt">Rifaximin Tablet</p>
+                    <p class="product-usp">For Traveler's Diarrhea & IBS</p>
+                </article>
+
+                <!-- Neurology & Vitamins Products -->
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">TRACE-D3</h3>
+                    <p class="product-salt">Vitamin D3 60k</p>
+                    <p class="product-usp">The Weekly Sunshine Dose (Sublingual)</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">TROCAL-K2</h3>
+                    <p class="product-salt">Calcium + Calcitriol + Vit K2-7</p>
+                    <p class="product-usp">Directs Calcium to Bones, Not Arteries</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">VENTO-12</h3>
+                    <p class="product-salt">Methylcobalamin 1500mcg Inj</p>
+                    <p class="product-usp">Neuronal Rejuvenator</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">VENTO-D3</h3>
+                    <p class="product-salt">Methylcobalamin + Vit D3 + ALA</p>
+                    <p class="product-usp">For Diabetic Neuropathy</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">TRIPLINE-M</h3>
+                    <p class="product-salt">Pregabalin + Methylcobalamin</p>
+                    <p class="product-usp">Stops Burning Sensation in Nerves</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">TRIPLINE PLUS</h3>
+                    <p class="product-salt">Pregabalin + Nortriptyline</p>
+                    <p class="product-usp">For Severe Neuropathic Pain</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">TRIOZINC</h3>
+                    <p class="product-salt">Lycopene + Multivitamins</p>
+                    <p class="product-usp">Complete Antioxidant Shield</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="neuro-vit">
+                    <h3 class="product-name">TIBOLAC</h3>
+                    <p class="product-salt">B-Complex + Lactic Bacillus</p>
+                    <p class="product-usp">Vitamin Supplementation during Antibiotics</p>
+                </article>
+
+                <!-- Specialty Products -->
+                <article class="product-card scroll-fade-in" data-category="specialty">
+                    <h3 class="product-name">TROPEP</h3>
+                    <p class="product-salt">Ear Drops (Lignocaine+Clotrimazole)</p>
+                    <p class="product-usp">Complete Ear Care (Pain & Fungal)</p>
+                </article>
+
+                <article class="product-card scroll-fade-in" data-category="specialty">
+                    <h3 class="product-name">TROCORT-6</h3>
+                    <p class="product-salt">Deflazacort 6mg</p>
+                    <p class="product-usp">Versatile Steroid with Wide Coverage</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Trovent Life Sciences. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
